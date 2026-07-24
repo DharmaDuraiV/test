@@ -5,7 +5,7 @@ function CreateProduct() {
     productname: "",
     price: "",
     description: "",
-    isAvailable: true,
+    isAvailable: false,
   });
 
   const { productname, price, description, isAvailable } = product;
